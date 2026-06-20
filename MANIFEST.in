@@ -1,0 +1,2 @@
+include windows_sysinfo/app.ico
+recursive-include tests *.py
