@@ -95,4 +95,4 @@ MIT — Detaylar için [`LICENSE`](LICENSE) dosyasına bakın.
  
 ---
 
-**Hazırlayan / Prepared by:** Asri Akdeniz — asriakdeniz@gmail.com - www.asriakdeniz.com
+**Hazırlayan / Prepared by:** Asri Akdeniz — www.asriakdeniz.com — asriakdeniz@gmail.com - www.asriakdeniz.com
