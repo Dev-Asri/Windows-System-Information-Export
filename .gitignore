@@ -20,11 +20,11 @@ env/
 *.swo
 
 # Project generated files
-*.html
-*.txt
+*_System_Information_Export.*
+*_Folders_Files.txt
+Folders_Files.txt
 *.excel
 *.text
-Folders_Files.txt
 
 # OS
 Thumbs.db
@@ -32,3 +32,6 @@ Thumbs.db
 
 # Test cache
 .pytest_cache/
+
+# Project reference token
+.opencode/

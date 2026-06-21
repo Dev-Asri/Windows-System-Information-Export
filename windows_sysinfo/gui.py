@@ -496,9 +496,12 @@ class SysInfoGUI:
                         elif k == "c_drive":
                             include_files = self.cd_include_var.get()
                             self.data[n] = {"folders": c.get_c_drive_folders(include_files)}
+                            hostname = socket.gethostname().replace(" ", "_")
+                            safe_host = "".join(c for c in hostname if c.isalnum() or c in "_-.").strip(".")
+                            cdrive_fn = f"{safe_host}_Folders_Files.txt" if safe_host else "Folders_Files.txt"
                             SystemCollector.save_c_drive_list(
                                 self.data[n]["folders"],
-                                os.path.join(os.getcwd(), "Folders_Files.txt"))
+                                os.path.join(os.getcwd(), cdrive_fn))
                         elif k == "drivers":
                             self.data[n] = {"drivers": c.get_drivers()}
                         else:

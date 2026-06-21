@@ -92,7 +92,7 @@ pytest tests/ -v
 ## Lisans / License
 
 MIT — Detaylar için [`LICENSE`](LICENSE) dosyasına bakın.
-
+ 
 ---
 
 **Hazırlayan / Prepared by:** Asri Akdeniz — asriakdeniz@gmail.com - www.asriakdeniz.com
